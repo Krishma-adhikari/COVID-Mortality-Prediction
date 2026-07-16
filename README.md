@@ -53,3 +53,6 @@ pip install -r requirements.txt
 ```bash
 jupyter notebook COVID_Mortality_Prediction.ipynb
 ```
+
+# Author
+Krishma Adhikari
